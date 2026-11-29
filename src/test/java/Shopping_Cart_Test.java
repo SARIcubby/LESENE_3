@@ -93,18 +93,19 @@ public class Shopping_Cart_Test {
            else
                System.out.println("שגיעה יש פריטי בעגלה");
         }
+
     @Test
     @DisplayName("test3")
     public void price_name()  {
 //        הציגי לכל פריט את מחירו
 
-        List<WebElement> name = driver.findElements(By.xpath("//div[@class = 'inventory_item_name']"));
+        List<WebElement> name = driver.findElements(By.xpath("//div[@class ='inventory_item_name ']"));
         List<WebElement> price_1 = driver.findElements(By.xpath("//div[@class = 'inventory_item_price']"));
 
 //        driver.findElement(By.className("class='inventory_item_name'"));
 //        driver.findElement(By.className("class='inventory_item_price'"));
         for (int i = 0; i <name.size() ; i++) {
-            System.out.println((name.get(i))+(price_1.get(i)).getText());
+            System.out.println((name.get(i)).getText()+(price_1.get(i)).getText());
 
 
         }
